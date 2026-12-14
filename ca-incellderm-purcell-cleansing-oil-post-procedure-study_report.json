@@ -852,5 +852,9 @@
       ],
       "conclusion": "Cette étude confirme que l'Huile Démaquillante INCELLDERM Purcell de RIMAN Skincare possède un attrait fondamental solide sur le marché canadien, notamment grâce à sa texture légère et ses propriétés anti-inflammatoires dérivées de l'Huile de Graine de Nigelle. Avec une moyenne composite de 3,63 et une satisfaction élevée parmi les professionnels B2B, le produit est bien positionné pour les segments de soins post-procédure. Cependant, le NPS négatif (-2,5) et la faible confiance des consommateurs dans le brevet Berryflux Vita mettent en évidence des domaines critiques d'amélioration. Les défis principaux ne sont pas liés à la formulation mais sont structurels : disponibilité limitée et clarté éducative insuffisante concernant la tolérance aux microfluidiseurs. En tirant parti de RIMAN Mall pour une meilleure distribution et en déployant des kits éducatifs recommandés par des dermatologues, RIMAN peut convertir les utilisateurs passifs en défenseurs. Les itérations futures devraient se concentrer sur la communication des bénéfices cliniques spécifiques de la structure INCI descendante pour combler l'écart entre l'innovation scientifique et la perception du consommateur, assurant une croissance durable dans le paysage compétitif de la dermatologie coréenne."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
